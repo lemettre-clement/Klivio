@@ -1,0 +1,297 @@
+@media (max-width: 1023px) {
+    /* Header */
+    header {
+        height: auto;
+        min-height: 60px;
+        padding: 20px;
+        position: relative;
+    }
+    .logo-forma {
+        flex: 1;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 15px;
+    }
+    .logo-header {
+        height: 40px;
+    }
+    .forma {
+        display: none;
+        flex-basis: 100%;
+        padding: 5px 0;
+    }
+    .search{
+        display: none;
+    }
+    header .btn {
+        display: none;
+    }
+    .burger {
+        display: block;
+    }
+    .burger summary {
+        list-style: none;
+        color: white;
+        font-size: 30px;
+    }
+    .menu {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        background-color: #152237;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        z-index: 2;
+    }
+    .menu a {
+        color: white;
+        text-decoration: none;
+        font-size: 20px;
+    }
+    /* Section 1 : Hero */
+    .hero { 
+        height: 400px; 
+    }
+    .hero-contenu {
+        padding: 0 50px;
+        text-align: center;
+        gap: 20px;
+    }
+    .hero-contenu h1 {
+        font-size: 32px;
+    }
+    .hero-contenu p {
+        font-size: 20px;
+    }
+    .hero-contenu .btn {
+        width: 140px;
+        height: 40px;
+        font-size: 15px;
+    }
+    /* Section 2/3 : Formations Populaires/Recentes */
+    .form {
+        padding: 40px 20px;
+        gap: 25px;
+    }
+    .form h2{
+        font-size: 30px;
+        text-align: center;
+        font-weight: 800;
+    }
+    .pos-card {
+        flex-direction: column;
+        gap: 40px;
+    }
+    .card {
+        width: 100%;
+        padding: 0 30px;
+    }
+    .pos img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+    .card p {
+        font-size: 16px;
+    }
+    .price {
+        right: 5%;
+        bottom: -12px;
+        font-size: 20px;
+    }
+    .btn-form {
+        margin: 0;
+        align-self: center;
+        font-size: 14px;
+    }
+    /* Section 4: Avis */
+    .sec-avis {
+        padding: 40px;
+        gap: 10px;
+    }
+    .sec-avis h2 {
+        font-size: 30px;
+    }
+    .avis {
+        flex-direction: column;
+        margin: 20px;
+        gap: 40px;
+    }
+    .avis-card {
+        align-items: center;
+    }
+    .avis-card p {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+    .avis-photo {
+        width: 150px;
+        height: 150px;
+    }
+    /* Section 5: Avantages */
+    .avantages {
+        flex-direction: column;
+        padding: 40px;
+        gap: 20px;
+    }
+    .avantages img {
+        width: 100%;
+        height: 30%; 
+    }
+    .div-av h2{
+        font-size: 30px;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .div-av p{
+        font-size: 20px;
+        gap: 15px;
+    }
+    .div-av p svg{
+        width: 24px;
+        height: 24px;
+    }
+    /* Section 6: Creer Formation */
+    .create-form {
+        flex-direction: column;
+        padding: 40px;
+        gap: 20px;
+    }
+    .create-form img{
+        width: 100%;
+        height: 30%;
+        object-fit: cover;
+    }
+    .create-form h2{
+        font-size: 30px;
+        margin-bottom: 0;
+        text-align: center;
+    }
+    .create-form h2 span{
+        display: none;
+    }
+    .create-desktop-img{
+        display: none;
+    }
+    .div-create img{
+        display: block;
+    }
+    .div-create p{
+        font-size: 20px;
+    }
+    .div-create p svg{
+        width: 24px;
+        height: 24px;
+    }
+    /* Section 7: A Propos */
+    .about {
+        flex-direction: column;
+        height: auto;
+    }
+    .about-div {
+        margin: 0;
+        padding: 50px;
+        gap: 20px;
+    }
+    .about-div h2 {
+        font-size: 30px;
+        text-align: center;
+    }
+    .about-div p {
+        font-size: 18px;
+    }
+    .about-logo { 
+        padding: 160px 40px;
+    }
+    .about-logo img {
+        width: 60%;
+        height: auto;
+    }
+    /* Section 8: Formulaire */
+    .sec-form {
+        padding: 40px 15px;
+        gap: 20px;
+    }
+    .sec-form h2{
+        text-align: center;
+    }
+    .green-line{
+        display: none;
+    }
+    .sec-form h2 {
+        font-size: 30px;
+    }
+    .sec-form form {
+        width: 100%;
+        margin: 20px 0 0;
+        gap: 25px;
+    }
+    .name-mail {
+        flex-direction: column;
+        gap: 25px;
+    }
+    .name-mail input {
+        height: 45px;
+    }
+    .sec-form form textarea {
+        height: 200px;
+    }
+    .sec-form form button {
+        padding: 15px 50px;
+        width: 100%;
+        border-radius: 5px;
+    }
+    .div-color{
+        background: linear-gradient(90deg, #44DD8A, #33C6B5);
+    }
+    /* Footer */
+    .hr{
+        display: none;
+    }
+    .footer-bot{
+        display: none;
+    }
+    footer {
+        padding: 40px; 
+    }
+    .btn-footer{
+        display: none;
+    }
+    .footer-top {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        text-align: center;
+    }
+    .logo-footer {
+        width: 200px;
+        height: auto;
+    }
+    .mentions-coord {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+    .mentions{
+        align-items: center;
+    }
+    .mentions h3{
+        font-size: 15px;
+    }
+    .mentions p{
+        font-size: 15px;
+    }
+    .coord{
+        align-items: flex-start;
+    }
+    .coord h3{
+        font-size: 15px;
+        align-self: center;
+    }
+    .coord p{
+        text-align: left;
+    }
+}

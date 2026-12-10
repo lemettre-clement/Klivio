@@ -1,0 +1,642 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Montserrat;
+    overflow-x: clip;
+}
+
+/*Header*/
+
+header{
+    background-color: #152237;
+    width: auto;
+    height: 10vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.logo-forma{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 30%;
+    height: 90%;
+}
+
+.logo-header {
+    height: 50%;
+    width: auto;
+}
+
+
+
+.forma {
+    text-decoration: none;
+    color: white;
+    font-size: medium;    
+}
+
+.search {
+    display: flex;
+    flex-direction: row;
+    width: 30%;
+    height: 50%;
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 5px 15px;
+}
+
+.search input{
+    flex: 1;
+    border: none;
+    background-color: transparent;
+    color: white;
+}
+
+.search input::placeholder{
+    color: white;
+    font-size: medium;
+}
+
+.search input:focus {
+  outline: none;
+}
+
+.icone-blanche {
+  filter: brightness(0) invert(1);
+}
+
+nav {
+    width: 30%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    height: 50%;
+}
+
+.btn{
+    border-radius: 10px;
+    text-decoration: none;
+    height: 45px;
+    width: 150px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: medium;
+}
+
+.connexion {
+    background-color: white;
+    color: #152237;
+}
+
+.inscription {
+    background: linear-gradient(90deg, #44DD8A, #15B7E2);
+    color: #152237;
+}
+
+.burger {
+    display: none;
+}
+
+/*Section 1: Hero*/
+
+.hero {
+    width: 100%;
+    height: 550px;
+    position: relative;
+}
+
+.hero img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+}
+
+.hero-contenu{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background: linear-gradient(90deg, #44DD8ACC, #15B7E2CC);
+}
+
+.hero-contenu h1{
+    font-weight: 900;
+    font-size: 48px;
+    color: #152237;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.hero-contenu p{
+    font-size: 20px;
+    color: #152237;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+/* Section 2/3 : Formations populaires/Recentes */
+
+.form{
+    width: 100%;
+    height: auto;
+    padding: 50px 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;  
+}
+
+.color-bg-rec{
+    background-color: #152237;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+.populaire{
+    color: #152237;
+}
+
+.recentes{
+    color: white;
+}
+
+.star {
+    width: 23px;
+    height: 23px;
+    filter: brightness(0) saturate(100%) invert(69%) sepia(84%) saturate(2124%) hue-rotate(355deg) brightness(109%) contrast(138%);
+}
+
+.star-empty{
+    opacity: 30%;
+}
+
+.pos-card{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.card{
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card s{
+    font-size: 10px;
+    font-weight: lighter;
+}
+
+.card p{
+    font-size: 16px;
+}
+
+.card h3{
+    margin-top: 15px;
+}
+
+.pos{
+    position: relative;
+}
+
+.price{
+    position: absolute;
+    right: 15%;
+    bottom: -5%;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.pop-price{
+    background-color: #152237;
+    color: white;
+}
+
+.rec-price{
+    background-color: white;
+    color: #152237;
+}
+
+.btn-form{
+    padding: 5px 10px;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px 30px;
+    margin: 0px 40%;
+    border-radius: 5px;
+
+}
+
+.btn-pop{
+    background-color: #152237;
+    color: white;
+}
+
+.btn-rec{
+    color: #152237;
+    background-color: white;
+}
+
+/* Section 4: Avis */
+
+.sec-avis{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    padding: 70px 200px;
+}
+
+.sec-avis h2{
+    color: #152237;
+    font-weight: 900;
+    font-size: 40px;
+}
+
+.avis{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin: 50px;
+}
+
+.avis-card{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-items: flex-start;
+}
+
+.avis-card p{
+    line-height: 2;
+    font-size: 16px;
+    color: black;
+}
+
+.avis-card h3{
+    margin: 10px 0;
+    color: #152237;
+}
+
+.avis-photo{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Section Avantages */
+
+.avantages{
+    background-color: #F5F5F5;
+    display: flex;
+    flex-direction: row;
+    padding: 100px;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.div-av{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    gap: 20px;
+}
+
+.div-av h2{
+    color: #152237;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.div-av p{
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    font-size: 24px;
+    color: #000000;
+}
+
+.div-av p svg{
+    flex-shrink: 0;
+}
+
+.avantages img{
+    width: 50%;
+    height: auto;
+}
+
+/* Creer Vos Formations */
+
+.create-form{
+    background-color: #44DD8A;
+    display: flex;
+    flex-direction: row;
+    padding: 100px;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+}
+
+.create-desktop-img{
+    width: 48%;
+    height: auto;
+    object-fit: cover;
+}
+
+
+.div-create{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-evenly;
+    gap: 20px;
+    flex: 1;
+}
+
+.div-create img{
+    display: none;
+}
+
+.div-create h2{
+    color: #152237;
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+.div-create p{
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    font-size: 24px;
+    color: #000000;
+}
+
+.div-create p svg{
+    flex-shrink: 0;
+}
+
+
+/* Section : about*/
+
+.about {
+    display: flex;
+    flex-direction: row;
+    max-width: 100%;
+    height: auto;
+    min-height: 80vh;
+}
+
+.about-div{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: flex-start;
+    justify-content: center;
+    margin: 160px;
+    height: auto;
+}
+
+.about-div h2{
+    font-size: 40px;
+    font-weight: 900;
+    color: #152237;
+}
+
+.about-div p{
+    font-size: 18px;
+    line-height: 30px;
+    color: #152237;
+}
+
+.about-logo{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #152237;
+    padding: 100px;
+}
+.about-logo img{
+    width: 70%;
+    max-width: 400px;
+    height: auto;
+}
+
+/* Section: Form */
+
+.sec-form{
+    width: 100%;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.sec-form h2{
+    font-size: 40px;
+    color: #152237;
+    font-weight: 900;
+}
+
+.green-line{
+    border: 1px solid #44DD8A;
+    width: 20%;
+}
+
+.sec-form form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 50px;
+    width: 90%;
+    margin: 50px;
+}
+
+.name-mail{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+.name-mail input{
+    flex: 1;
+    background-color: #152237;
+    border: none;
+    color: white;
+    height: 50px;
+    font-size: 15px;
+    padding: 20px;
+}
+
+.name-mail input::placeholder{
+    color: white;
+    font-size: 15px;
+}
+
+.sec-form form textarea{
+    resize: none;
+    width: 100%;
+    background-color: #152237;
+    height: 300px;
+    color: white;
+    padding: 20px;
+}
+
+.sec-form form textarea::placeholder{
+    color: white;
+}
+
+.sec-form form button{
+    color: #152237;
+    background-color: #44DD8A;
+    padding: 20px 200px;
+    border: none;
+    border-radius: 15px;
+    font-size: 15px;
+}
+
+/* div degradé */
+
+.div-color{
+    background: linear-gradient(90deg, #44DD8A, #18A0FB);
+    height: 30px;
+    width: 100%;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #152237;
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 100px;
+    color: white;
+}
+
+.footer-top {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.logo-footer{
+    width: clamp(180px, 18vw, 250px);
+    height: auto;
+}
+
+.mentions-coord{
+    display: flex;
+    flex-direction: row;
+    gap: 90px;
+
+}
+
+.mentions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    font-size: 15px;
+}
+
+.mentions a{
+    text-decoration: none;
+    color: white;
+}
+
+.coord {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    font-size: 15px;
+    color: white;
+}
+
+.coord p{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.coord img{
+    width: 25px;
+    height: 25px;
+}
+
+h3 {
+    margin-bottom: 20px;
+}
+
+.hr {
+    width: 100%;
+    border: 1px solid #44DD8A;
+    height: 2px;
+    margin: 30px;
+}
+
+.btn-footer{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: auto;
+}
+
+.footer-bot{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-bot p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.icone-rs{
+    width: 50px;
+    height: 50px;
+}
+
